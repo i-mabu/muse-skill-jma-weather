@@ -1,0 +1,5 @@
+name: "jma-weather"
+title: "JMA Weather and Disaster Info Lookup"
+description: "Look up Japan Meteorological Agency forecasts, warnings, recent earthquakes, tsunami and volcano information by place name for conversational confirmation, when asked about weather or disaster information in Japan."
+category: "Work and knowledge"
+include_in_prompt: true
