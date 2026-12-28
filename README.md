@@ -17,4 +17,6 @@ Install this repository as a Muse custom skill (a directory containing `SKILL.md
 
 ## License
 
-No license has been granted yet. All rights reserved until a license is added.
+MIT License. See [LICENSE](LICENSE).
+
+The code and documentation in this repository are MIT-licensed; weather and disaster data itself belongs to the Japan Meteorological Agency and is subject to the terms in [NOTICE.md](NOTICE.md).
