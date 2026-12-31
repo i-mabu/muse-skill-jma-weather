@@ -13,10 +13,10 @@ Install this repository as a Muse custom skill (a directory containing `SKILL.md
 - `SKILL.md` — the skill instructions.
 - `scripts/jma.py` — dependency-free Python helper (standard library only, no API key).
 - `references/audit.md` — audit record for the reference implementation this was ported from.
-- `NOTICE.md` — attribution for the ported code tables and parsing approach, and for JMA data.
+- `NOTICE.en.md` — attribution for the ported code tables and parsing approach, and for JMA data.
 
 ## License
 
 MIT License. See [LICENSE](LICENSE).
 
-The code and documentation in this repository are MIT-licensed; weather and disaster data itself belongs to the Japan Meteorological Agency and is subject to the terms in [NOTICE.md](NOTICE.md).
+The code and documentation in this repository are MIT-licensed; weather and disaster data itself belongs to the Japan Meteorological Agency and is subject to the terms in [NOTICE.en.md](NOTICE.en.md).

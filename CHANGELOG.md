@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Made the previously English-only NOTICE Japanese-first (new Japanese `NOTICE.md` with the MIT license text kept verbatim; English in `NOTICE.en.md`) and updated references.
+
 - Documentation: made the Japanese README primary (`README.md`) and moved the English version to `README.en.md`, updating the language-switch links.
 
 ## [0.1.0] - 2026-12-28

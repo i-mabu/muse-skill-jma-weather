@@ -1,10 +1,8 @@
 # NOTICE
 
-`scripts/jma.py` is an independent reimplementation written for Muse conversational
-confirmation. Its endpoint selection, code tables (warning codes, prefectures, weather
-codes), area-resolution scoring, and parsing approach were ported from
-[b84330808/mcp-server-jma](https://github.com/b84330808/mcp-server-jma) v0.1.0,
-which is licensed under the MIT License:
+[日本語](NOTICE.md) | [English](NOTICE.en.md)
+
+`scripts/jma.py` は、Museでの会話確認用に書かれた独立した再実装です。エンドポイントの選定、コード表（警報コード、都道府県、天気コード）、地域解決のスコアリング、解析方針は、MIT Licenseの下で公開されている [b84330808/mcp-server-jma](https://github.com/b84330808/mcp-server-jma) v0.1.0 から移植しました。
 
 ```text
 MIT License
@@ -30,7 +28,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-Weather and disaster data itself is from the Japan Meteorological Agency website
-(出典：気象庁ホームページ, https://www.jma.go.jp/), under the JMA website terms
-(government standard terms v2.0, CC BY 4.0 compatible). The `bosai` JSON files are
-unofficial internal endpoints of the JMA website, not an official API.
+気象・防災データ自体は気象庁ホームページ（出典：気象庁ホームページ、https://www.jma.go.jp/）のもので、気象庁ホームページの利用規約（政府標準利用規約第2.0版、CC BY 4.0互換）に従います。`bosai` JSONファイルは気象庁ホームページの非公式な内部エンドポイントであり、公式APIではありません。
