@@ -1,22 +1,22 @@
 # 🌦️ JMA Weather and Disaster Info Lookup
 
-[日本語](README.ja.md)
+[English](README.en.md) | [日本語](README.md)
 
-A Muse skill for looking up Japan Meteorological Agency (JMA) forecasts, warnings, recent earthquakes, tsunami, and volcano information by place name, for conversational confirmation. It bundles a dependency-free Python helper (`scripts/jma.py`) that reads the unofficial `bosai` JSON on the JMA website; it is not an official API and not a replacement for official alerting.
+地名から気象庁の天気予報、警報・注意報、直近の地震、津波、火山情報を引いて対話で確認するためのClaude Skillです。依存なしのPythonヘルパー（`scripts/jma.py`）を同梱し、気象庁サイト内部の非公式JSON（bosai配下）を読みます。公式APIではなく、公式の警報配信の代わりにはなりません。
 
-## Usage
+## 使い方
 
-Install this repository as a Muse custom skill (a directory containing `SKILL.md` and `skill.yaml`), then ask Muse for work in this area; the skill's `description` in `skill.yaml` decides when it is loaded.
+このリポジトリをClaudeのカスタムSkill（`SKILL.md` と `skill.yaml` を含むディレクトリ）として配置し、この分野の作業を依頼してください。読み込みの判断は `skill.yaml` の `description` で行われます。
 
-## Contents
+## 内容
 
-- `SKILL.md` — the skill instructions.
-- `scripts/jma.py` — dependency-free Python helper (standard library only, no API key).
-- `references/audit.md` — audit record for the reference implementation this was ported from.
-- `NOTICE.md` — attribution for the ported code tables and parsing approach, and for JMA data.
+- `SKILL.md` — Skillの指示本文。
+- `scripts/jma.py` — 依存なしのPythonヘルパー（標準ライブラリのみ、APIキー不要）。
+- `references/audit.md` — 移植元となった参考実装の監査記録。
+- `NOTICE.md` — 移植したコード表・解析方針と気象庁データの出典表記。
 
-## License
+## ライセンス
 
-MIT License. See [LICENSE](LICENSE).
+MITライセンスです。詳細は [LICENSE](LICENSE) を参照してください。
 
-The code and documentation in this repository are MIT-licensed; weather and disaster data itself belongs to the Japan Meteorological Agency and is subject to the terms in [NOTICE.md](NOTICE.md).
+このリポジトリのコードと文書はMITライセンスですが、気象・防災データ自体の権利は気象庁に帰属し、[NOTICE.md](NOTICE.md) の条件に従います。
